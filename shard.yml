@@ -1,0 +1,10 @@
+name: ara3377
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Money Math Visual Builder — builds budgets and change visually: perimeter, area, copies and diagonal at any scale (ARA 3377, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3377:
+    main: src/main.cr
